@@ -1,0 +1,357 @@
+Domyślnie
+Akcja
+Kliknięcie
+Wyłączony
+Następny profil
+Zwykły przycisk
+Wybierz
+Wybierz z listy
+Naciśnij klawisz…
+Częsta akcja
+Klawisz lub skrót
+Kliknięcie myszy
+Nic nie rób (wyłącz przycisk)
+Stuknięcie / przytrzymanie (dwie akcje)
+Przytrzymaj (naciśnij ponownie, aby puścić)
+Makro (kilka klawiszy)
+Turbo (przytrzymaj = powtarzaj)
+Wpisz tekst
+Przełącz na następny profil
+Uruchom polecenie / skrypt
+Anuluj
+Zapisz
+Robi
+Litery a–z, cyfry, spacja, . , ! i nowa linia.
+Tekst do wpisania
+Szybkie naciśnięcie robi jedno, przytrzymanie przycisku robi drugie.
+Stuknięcie
+Przytrzymanie
+Przytrzymaj dłużej niż (ms)
+Naciśnij raz, a klawisz pozostanie wciśnięty (świetne do auto-chodzenia). 
+Naciśnij ponownie, aby puścić.
+Trzyma wciśnięty
+Przełącza między profilami programu, w którym jesteś. 
+Utwórz kilka profili dla tego samego programu, aby z tego korzystać.
+Przycisk nic nie robi w programach tego profilu.
+Kliknij przycisk, a potem naciśnij klawisz lub kombinację.
+Wysyła
+Klawisze po kolei
+Kliknij Nagraj i naciskaj klawisze jeden po drugim. 
+Esc lub Stop kończy nagrywanie.
+Nagraj
+Usuń ostatni klawisz
+Wyczyść
+Nagraj moje przerwy
+Zachowaj przerwy dokładnie tak, jak naciskasz klawisze
+Przerwa między klawiszami (ms)
+Gdy trzymasz przycisk myszy, klawisz jest naciskany raz po 
+raz – jak przycisk turbo. Przestaje, gdy puścisz.
+Powtarza
+Naciśnięć na sekundę
+Uruchamia polecenie lub plik skryptu po naciśnięciu przycisku 
+(przez bash, jako ty).
+Polecenie
+Wybierz plik skryptu
+Wybierz klawisz
+Naciśnij klawisze…
+Brak klawiszy
+Stop
+Wybierz skrypt
+Nieobsługiwane: 
+Resetuj wszystko
+Przywróć wszystkie przyciski tego profilu do domyślnych
+Eksportuj ten profil…
+Eksportuj wszystkie profile…
+Importuj profile…
+Zapisz / wczytaj profile
+Przyciski
+Programy
+Ustawienia
+Profil
+Nowy profil
+Zmień nazwę profilu
+Usuń profil
+Przycisk Hypershift
+Przytrzymaj go, aby każdy inny przycisk miał drugą funkcję
+Dotyczy
+Dodaj program
+Funkcje tego profilu działają tylko w tych programach. 
+Wszędzie indziej przyciski działają normalnie.
+Profil włączony
+Wyłącz, aby zachować profil bez używania go
+Wszystkie programy
+Używaj tego profilu wszędzie (profile programów nadal mają pierwszeństwo w swoich programach)
+Hypershift
+Szybkość myszy (DPI)
+DPI w tym profilu
+0 = bez zmian. Wraca do normy, gdy opuścisz program.
+Myszy
+Funkcje działają tylko dla myszy włączonych tutaj. 
+Porusz myszą, aby się pojawiła.
+Warstwa
+Normalna
+Przyciski boczne 1–12 (myszy MMO)
+Naciśnij przycisk myszy, a jego wiersz się podświetli. Kliknij funkcję, aby wybrać klawisz, 
+makro, turbo lub skrypt. ↺ = domyślnie.
+Przycisk {}
+Kółko i inne przyciski
+Przypisanie przewijania w górę/dół zastępuje zwykłe przewijanie w tym programie.
+Naciśnij przycisk myszy (lub przewiń), a pojawi się tutaj.
+Przewiń w górę
+Przewiń w dół
+Przechył kółka w lewo
+Przechył kółka w prawo
+Środkowy przycisk
+Przycisk wstecz
+Przycisk dalej
+Dodatkowy przycisk (dalej)
+Dodatkowy przycisk (wstecz)
+Dodatkowy przycisk (zadanie)
+Wygląd
+Zgodnie z systemem
+Jasny
+Ciemny
+Motyw
+Język
+Zacznie działać przy następnym otwarciu Hypermouse
+Ogólne
+Powiadomienie, gdy profil staje się aktywny
+Pokaż w zasobniku
+Ikona na górnym pasku z szybkim wł./wył.
+Uruchamiaj przy logowaniu
+Włączaj funkcje myszy automatycznie po zalogowaniu
+Skrót awaryjnego zatrzymania
+Wyłącza i włącza wszystkie funkcje myszy
+Dodaj skrót klawiszowy w ustawieniach pulpitu, który uruchamia: hypermouse --toggle
+Zaawansowane
+Funkcje zaawansowane
+Hypershift, stuknięcie/przytrzymanie, makra, turbo, skrypty, DPI i więcej
+Normalna szybkość myszy
+Normalne DPI
+Używane poza profilami z własnym DPI. 0 = zapamiętaj, co miała mysz.
+Domyślne dla nowych funkcji
+Naciśnięcia turbo na sekundę
+Przerwa makra między klawiszami (ms)
+Kopie zapasowe
+Automatyczne kopie zapasowe
+Przechowuje 10 ostatnich wersji twoich profili. Przywróć przez Importuj w menu ⋮.
+Otwórz folder kopii
+Usługa
+Działa
+Zatrzymana
+Zapisano
+Nie udało się zapisać: {}
+Klawisz Hypershift
+Profil wyłączony
+Dotyczy wszystkich programów
+Dotyczy wybranych programów
+Brak programów
+Dodaj jeden przez + – inaczej profil nie jest używany
+Usuń program
+Przywróć domyślne
+Profil o tej nazwie już istnieje
+Profil utworzony – wybierz jego programy w zakładce Programy
+Jak nazywa się gra lub program?
+Utwórz
+Zmieniono nazwę
+Zmień nazwę
+Nowa nazwa profilu:
+Usunąć profil {}?
+Jego funkcje zostaną usunięte. Przyciski działają normalnie w tych programach.
+Usuń
+Profil usunięty
+Program usunięty
+Program dodany
+Wybierz spośród tego, co jest teraz otwarte. Najpierw uruchom grę, jeśli jej nie ma.
+Wpisz klasę okna programu (twój pulpit nie pozwala Hypermouse wyświetlić okien
+ – zainstaluj kdotool w KDE
+Nie znaleziono otwartych okien
+Brakuje? Wpisz tutaj nazwę okna
+Wskaż okno…
+Dodaj
+Kliknij teraz okno programu…
+Nie wybrano okna – przełącz się na program w ciągu 3 sekund
+Dodano: {}
+Zresetować wszystkie funkcje w {}?
+Zresetować wszystkie funkcje w {} (warstwa Hypershift)?
+Wszystkie przyciski znów działają normalnie w programach tego profilu.
+Wszystko przywrócone do domyślnych
+Nowy przycisk: {}
+Wył.
+Hypershift (przytrzymaj {})
+Gdy trzymasz ten przycisk, pozostałe używają swoich funkcji Hypershift. 
+Sam przycisk nie robi nic innego w tym profilu.
+Użyj
+Hypershift: {}
+wył.
+Eksportuj profile
+Wyeksportowano profile: {}
+Nie udało się wyeksportować: {}
+Importuj profile
+Zaimportowano profile: {}
+Nie udało się zaimportować: {}
+Naciśnij nową kombinację (z Ctrl, Alt lub Super). Esc anuluje.
+Awaryjne zatrzymanie: {}
+Teraz niepodłączona
+Znaleziono mysz: {}
+Zaktualizowano myszy
+Nie wybrano myszy – funkcje są wyłączone
+Hypershift (przytrzymaj
+xremap nie jest zainstalowany. Zainstaluj pakiet xremap dla swojego pulpitu (zobacz README).
+Brak dostępu do myszy. Wyloguj się i zaloguj ponownie po instalacji (lub uruchom: sudo usermod -aG input $USER).
+Niektóre przyciski myszy są zablokowane (boczna klawiatura). Uruchom: sudo usermod -aG input $USER 
+– potem wyloguj się i zaloguj ponownie.
+Brak dostępu do /dev/uinput. Wyloguj się i zaloguj ponownie po instalacji (reguła udev Hypermouse daje dostęp).
+Kopiuj
+Wklej
+Wytnij
+Cofnij
+Ponów
+Zaznacz wszystko
+Wstecz (przeglądarka, pliki)
+Dalej (przeglądarka, pliki)
+Nowa karta
+Zamknij kartę
+Otwórz ponownie zamkniętą kartę
+Następna karta
+Poprzednia karta
+Odśwież
+Powiększ
+Pomniejsz
+Odtwórz / pauza
+Następny utwór
+Poprzedni utwór
+Głośniej
+Ciszej
+Wycisz
+Zrzut ekranu
+Przełącz okno
+Przegląd / menu aplikacji
+Zablokuj ekran
+Enter
+Esc
+Delete
+Lewy klik
+Podwójny klik
+Prawy klik
+Środkowy klik
+Stuknięcie: {} · Przytrzymanie: {}
+Przytrzymaj: {}
+Makro: {}
+Turbo: {} ({}/s)
+Tekst: {}
+Skrypt: {}
+Brak aktywnego profilu
+Funkcje myszy włączone
+Powiadomienia o profilach
+Otwórz Hypermouse
+Funkcje myszy są WYŁĄCZONE
+Aktywny: {}
+Profil {} aktywny
+Twoje funkcje myszy dla tego programu są włączone.
+Hypermouse WYŁ.
+Hypermouse WŁ.
+Wszystkie funkcje myszy są wyłączone. Naciśnij skrót ponownie, aby je włączyć.
+Twoje funkcje myszy znów działają.
+Dla tego programu jest tylko jeden profil.
+Zmieniono profil.
+Inne przyciski myszy
+Przyciski, które mysz wysyła jako klawisze (częste w tanich myszach). Naciśnij jeden, a pojawi się tutaj.
+Klawisz myszy {}
+Podświetlenie (RGB)
+Własny kolor w tym profilu
+Zwykłe podświetlenie wraca, gdy opuścisz program.
+Kolor dla każdego programu
+Każdy profil może podświetlić mysz własnym kolorem. Zostaw wyłączone, jeśli inna aplikacja (OpenRGB, Polychromatic…) steruje podświetleniem.
+Nie znaleziono myszy z regulowanym podświetleniem.
+Podłączona
+Odłączona
+Zostaw wyłączone, jeśli inna aplikacja (OpenRGB, Polychromatic…) steruje podświetleniem.
+Wyłączone – zachowaj moje podświetlenie
+Jeden kolor dla całego komputera
+Podświetlenie
+Kolor
+Efekt
+Stały kolor
+Oddychanie
+Tęcza
+Fala
+Gotowe kolory
+Stały
+Jeden kolor, który cały czas świeci
+Kolor powoli rozjaśnia się i gaśnie
+Przechodzi przez wszystkie kolory
+Kolory płyną przez urządzenie
+Jak zachowuje się światło
+Wybierz dowolny kolor
+Kliknij kolor, aby go użyć
+Hypermouse nie zmienia podświetlenia
+Cały komputer
+To samo światło wszędzie
+Dla programu
+Każdy program może mieć własne światło
+Nadaj temu programowi własne światło
+Kliknij, a potem naciśnij klawisz lub przycisk myszy
+Co ma robić ten przycisk myszy
+Wybierz częstą akcję, np. kopiuj, głośność lub zrzut ekranu
+Jakie kliknięcie wysyła przycisk
+Ten tekst zostanie wpisany po naciśnięciu przycisku
+Co się dzieje przy szybkim naciśnięciu
+Co się dzieje, gdy przytrzymasz przycisk
+Jak długo trzymasz, zanim liczy się jako przytrzymanie. 1000 ms = 1 sekunda.
+Klawisz pozostaje wciśnięty, aż naciśniesz przycisk ponownie
+Kliknij, a potem naciśnij klawisz lub skrót
+Zacznij nagrywać i naciskaj klawisze po kolei
+Przerwa między klawiszami. 1000 ms = 1 sekunda.
+Kliknij, a potem naciśnij klawisz do powtarzania
+Jak szybko klawisz się powtarza podczas trzymania
+Polecenie lub skrypt uruchamiany po naciśnięciu
+Wybierz profil do edycji
+Kliknij, a potem naciśnij przycisk Hypershift
+Co przyciski robią normalnie
+Co robią przyciski, gdy trzymasz Hypershift
+Jasny lub ciemny wygląd
+Krótka wiadomość po otwarciu programu z własnym profilem
+Wartość początkowa dla nowych przypisań
+Część w tle, dzięki której działają przyciski myszy
+Kliknij, aby wybrać, co robi ten przycisk
+Zaznacz programy dla tego profilu
+Pomóż ulepszyć Hypermouse
+Wyślij opinię
+Napisz, czego brakuje lub co nie działało
+Wesprzyj
+Hypermouse jest darmowy – mały datek pomaga go rozwijać
+Zakończ
+Otwórz
+Dostępny jest Hypermouse {}
+Aktualizuj
+Pobiera i instaluje nową wersję. Twoje profile zostaną zachowane.
+Dostępny jest Hypermouse {} – zaktualizuj go menedżerem pakietów
+Aktualizowanie Hypermouse…
+Pobieranie…
+Instalowanie… (wpisz hasło)
+Aktualizacja nie powiodła się
+Zamknij
+Nic nie zostało zmienione. Spróbuj później lub użyj instalatora w jednej linii.
+Wersja {}
+Aktualna
+Sprawdź aktualizacje
+Sprawdzanie…
+Pyta GitHub teraz, czy jest nowszy Hypermouse
+Niektóre przyciski myszy są zablokowane (boczna klawiatura).
+Zezwól
+Pozwala Hypermouse czytać boczną klawiaturę myszy MMO (dodaje cię do grupy input). Prosi o hasło.
+Gotowe – wyloguj się i zaloguj ponownie, aby używać bocznej klawiatury.
+Hypermouse nie widzi, który program jest na wierzchu – GNOME potrzebuje małego rozszerzenia xremap.
+Zainstaluj
+Instaluje rozszerzenie xremap dla GNOME z extensions.gnome.org.
+Gotowe – wyloguj się i zaloguj ponownie, aby GNOME wczytał rozszerzenie.
+Nie udało się. Spróbuj później.
+Witaj w Hypermouse
+Naciśnij raz każdy przycisk myszy i przewiń – każdy się podświetli i dostanie własny wiersz.
+Kliknij przypisanie przycisku, aby dać mu nowe zadanie: klawisz, skrót, makro, turbo i nie tylko.
+Inne przyciski w każdej grze? Utwórz profil i dodaj grę w Programach.
+Rozumiem
+Ukrywa ten przewodnik. Twoje przyciski zostają bez zmian.
+Znaleziono dotąd {} przycisków
+Nie znaleziono jeszcze przycisków – naciśnij jeden!

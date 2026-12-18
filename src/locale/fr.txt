@@ -1,0 +1,357 @@
+Par défaut
+Action
+Clic
+Désactivé
+Profil suivant
+Bouton normal
+Choisir
+Choisir dans une liste
+Appuyez sur une touche…
+Action courante
+Touche ou raccourci
+Clic de souris
+Ne rien faire (désactiver le bouton)
+Appui / maintien (deux actions)
+Maintenir enfoncée (appuyer à nouveau pour relâcher)
+Macro (plusieurs touches)
+Turbo (maintenir = répéter)
+Saisir du texte
+Passer au profil suivant
+Lancer une commande / un script
+Annuler
+Enregistrer
+Fait
+Lettres a–z, chiffres, espace, . , ! et retour à la ligne.
+Texte à saisir
+Un appui rapide fait une chose, maintenir le bouton en fait une autre.
+Appui
+Maintien
+Maintenir plus de (ms)
+Appuyez une fois et la touche reste enfoncée (idéal pour avancer automatiquement). 
+Appuyez à nouveau pour relâcher.
+Maintient enfoncée
+Passe d'un profil à l'autre pour le programme dans lequel vous êtes. 
+Créez plusieurs profils pour le même programme pour l'utiliser.
+Le bouton ne fait rien dans les programmes de ce profil.
+Cliquez sur le bouton, puis appuyez sur la touche ou la combinaison.
+Envoie
+Touches dans l'ordre
+Cliquez sur Enregistrer et appuyez sur les touches l'une après l'autre. 
+Échap ou Arrêter termine l'enregistrement.
+Enregistrer
+Retirer la dernière touche
+Effacer
+Enregistrer mes pauses
+Garde les pauses exactement comme vous appuyez sur les touches
+Pause entre les touches (ms)
+Tant que vous maintenez le bouton de la souris, la touche est appuyée encore et 
+encore – comme un bouton turbo. Cela s'arrête quand vous relâchez.
+Répète
+Appuis par seconde
+Lance une commande ou un fichier script quand vous appuyez sur le bouton 
+(avec bash, en tant que vous).
+Commande
+Choisir un fichier script
+Choisir une touche
+Appuyez sur des touches…
+Pas encore de touches
+Arrêter
+Choisir un script
+Non pris en charge : 
+Tout réinitialiser
+Remettre tous les boutons de ce profil par défaut
+Exporter ce profil…
+Exporter tous les profils…
+Importer des profils…
+Enregistrer / charger des profils
+Boutons
+Programmes
+Paramètres
+Profil
+Nouveau profil
+Renommer le profil
+Supprimer le profil
+Bouton Hypershift
+Maintenez-le pour donner une seconde fonction à chaque autre bouton
+S'applique à
+Ajouter un programme
+Les fonctions de ce profil ne marchent que dans ces programmes. 
+Partout ailleurs, les boutons fonctionnent normalement.
+Profil activé
+Désactivez-le pour garder le profil sans l'utiliser
+Tous les programmes
+Utiliser ce profil partout (les profils de programme restent prioritaires dans leurs programmes)
+Hypershift
+Vitesse de la souris (DPI)
+DPI dans ce profil
+0 = ne pas changer. Revient à la normale quand vous quittez le programme.
+Souris
+Les fonctions ne s'appliquent qu'aux souris activées ici. 
+Bougez une souris pour la faire apparaître.
+Couche
+Normal
+Boutons latéraux 1–12 (souris MMO)
+Appuyez sur un bouton de la souris et sa ligne s'allume. Cliquez sur une fonction pour choisir une touche, 
+une macro, un turbo ou un script. ↺ = par défaut.
+Bouton {}
+Molette et autres boutons
+Assigner le défilement haut/bas remplace le défilement normal dans ce programme.
+Appuyez sur un bouton de votre souris (ou faites défiler) et il apparaît ici.
+Défiler vers le haut
+Défiler vers le bas
+Molette inclinée à gauche
+Molette inclinée à droite
+Bouton du milieu
+Bouton précédent
+Bouton suivant
+Bouton extra (suivant)
+Bouton extra (précédent)
+Bouton extra (tâche)
+Apparence
+Suivre le système
+Clair
+Sombre
+Thème
+Langue
+S'applique à la prochaine ouverture de Hypermouse
+Général
+Avis quand un profil devient actif
+Afficher dans la zone de notification
+Icône dans la barre supérieure avec marche/arrêt rapide
+Démarrer à la connexion
+Activer automatiquement les fonctions de la souris à la connexion
+Raccourci d'arrêt d'urgence
+Désactive et réactive toutes les fonctions de la souris
+Ajoutez un raccourci clavier dans les paramètres de votre bureau qui lance : hypermouse --toggle
+Avancé
+Fonctions avancées
+Hypershift, appui/maintien, macros, turbo, scripts, DPI et plus
+Vitesse normale de la souris
+DPI normal
+Utilisé hors des profils ayant leur propre DPI. 0 = retenir ce qu'avait la souris.
+Valeurs par défaut des nouvelles fonctions
+Appuis turbo par seconde
+Pause de macro entre les touches (ms)
+Sauvegardes
+Sauvegardes automatiques
+Garde les 10 dernières versions de vos profils. Restaurez avec Importer dans le menu ⋮.
+Ouvrir le dossier des sauvegardes
+Service
+En marche
+Arrêté
+Enregistré
+Impossible d'enregistrer : {}
+Touche Hypershift
+Profil désactivé
+S'applique à tous les programmes
+S'applique aux programmes choisis
+Pas encore de programmes
+Ajoutez-en un avec + – sinon le profil n'est pas utilisé
+Retirer le programme
+Retour par défaut
+Un profil porte déjà ce nom
+Profil créé – choisissez ses programmes dans Programmes
+Comment s'appelle le jeu ou le programme ?
+Créer
+Renommé
+Renommer
+Nouveau nom du profil :
+Supprimer le profil {} ?
+Ses fonctions sont supprimées. Les boutons fonctionnent normalement dans ces programmes.
+Supprimer
+Profil supprimé
+Programme retiré
+Programme ajouté
+Choisissez parmi ce qui est ouvert. Lancez d'abord le jeu s'il n'apparaît pas.
+Saisissez la classe de fenêtre du programme (votre bureau ne permet pas à Hypermouse de lister les fenêtres
+ – installez kdotool sous KDE
+Aucune fenêtre ouverte trouvée
+Il manque ? Saisissez ici le nom de la fenêtre
+Choisir une fenêtre…
+Ajouter
+Cliquez maintenant sur la fenêtre du programme…
+Aucune fenêtre choisie – passez au programme dans les 3 secondes
+Ajouté : {}
+Réinitialiser toutes les fonctions de {} ?
+Réinitialiser toutes les fonctions de {} (couche Hypershift) ?
+Tous les boutons fonctionnent à nouveau normalement dans les programmes de ce profil.
+Tout est revenu par défaut
+Nouveau bouton : {}
+Désactivé
+Hypershift (maintenir {})
+Tant que vous maintenez ce bouton, les autres utilisent leurs fonctions Hypershift. 
+Le bouton lui-même ne fait plus rien d'autre dans ce profil.
+Utiliser
+Hypershift : {}
+désactivé
+Exporter des profils
+{} profil(s) exporté(s)
+Impossible d'exporter : {}
+Importer des profils
+{} profil(s) importé(s)
+Impossible d'importer : {}
+Appuyez sur la nouvelle combinaison (avec Ctrl, Alt ou Super). Échap annule.
+Arrêt d'urgence : {}
+Non connectée pour le moment
+Souris trouvée : {}
+Souris mises à jour
+Aucune souris choisie – les fonctions sont désactivées
+Hypershift (maintenir
+xremap n'est pas installé. Installez le paquet xremap pour votre bureau (voir README).
+Pas d'accès à votre souris. Déconnectez-vous puis reconnectez-vous après l'installation (ou lancez : sudo usermod -aG input $USER).
+Certains boutons de votre souris sont bloqués (pavé latéral). Lancez : sudo usermod -aG input $USER 
+– puis déconnectez-vous et reconnectez-vous.
+Pas d'accès à /dev/uinput. Déconnectez-vous puis reconnectez-vous après l'installation (la règle udev de Hypermouse donne l'accès).
+Copier
+Coller
+Couper
+Annuler
+Rétablir
+Tout sélectionner
+Précédent (navigateur, fichiers)
+Suivant (navigateur, fichiers)
+Nouvel onglet
+Fermer l'onglet
+Rouvrir l'onglet fermé
+Onglet suivant
+Onglet précédent
+Actualiser
+Zoom avant
+Zoom arrière
+Lecture / pause
+Piste suivante
+Piste précédente
+Volume plus
+Volume moins
+Couper le son
+Capture d'écran
+Changer de fenêtre
+Vue d'ensemble / menu des applis
+Verrouiller l'écran
+Entrée
+Échap
+Suppr
+Clic gauche
+Double clic
+Clic droit
+Clic du milieu
+Appui : {} · Maintien : {}
+Maintenir enfoncée : {}
+Macro : {}
+Turbo : {} ({}/s)
+Texte : {}
+Script : {}
+Aucun profil actif
+Fonctions de la souris activées
+Avis de profil
+Ouvrir Hypermouse
+Les fonctions de la souris sont DÉSACTIVÉES
+Actif : {}
+Profil {} actif
+Vos fonctions de souris pour ce programme sont activées.
+Hypermouse DÉSACTIVÉ
+Hypermouse ACTIVÉ
+Toutes les fonctions de la souris sont désactivées. Appuyez à nouveau sur le raccourci pour les réactiver.
+Vos fonctions de souris sont de nouveau actives.
+Il n'y a qu'un profil pour ce programme.
+Profil changé.
+Autres boutons de votre souris
+Boutons que votre souris envoie comme des touches (fréquent sur les souris bon marché). Appuyez sur l'un d'eux pour le voir ici.
+Touche souris {}
+Éclairage (RGB)
+Couleur propre à ce profil
+Ton éclairage habituel revient quand tu quittes le programme.
+Couleur par programme
+Chaque profil peut éclairer ta souris de sa propre couleur. Laisse désactivé si une autre app (OpenRGB, Polychromatic…) gère l'éclairage.
+Aucune souris à éclairage réglable trouvée.
+Branchée
+Débranchée
+Laisse désactivé si une autre app (OpenRGB, Polychromatic…) gère l'éclairage.
+Désactivé – garder mon éclairage
+Une couleur pour tout l'ordinateur
+Éclairage
+Couleur
+Effet
+Couleur fixe
+Respiration
+Arc-en-ciel
+Vague
+Couleurs prêtes
+Fixe
+Une couleur qui reste allumée
+La couleur s'allume et s'éteint doucement
+Passe par toutes les couleurs
+Les couleurs défilent sur l'appareil
+Comment la lumière se comporte
+Choisis la couleur que tu veux
+Clique sur une couleur pour l'utiliser
+Hypermouse ne touche pas à ton éclairage
+Tout l'ordinateur
+La même lumière partout
+Par programme
+Chaque programme peut avoir sa propre lumière
+Donne à ce programme sa propre lumière
+Clique, puis appuie sur une touche ou un bouton de souris
+Ce que ce bouton de souris doit faire
+Choisis une action courante : copier, volume ou capture d'écran
+Quel clic de souris le bouton envoie
+Ce texte est tapé quand tu appuies sur le bouton
+Ce qui se passe avec un appui rapide
+Ce qui se passe quand tu maintiens le bouton
+Durée avant que ça compte comme un maintien. 1000 ms = 1 seconde.
+Cette touche reste enfoncée jusqu'au prochain appui
+Clique, puis appuie sur la touche ou le raccourci à envoyer
+Lance l'enregistrement, puis appuie sur les touches dans l'ordre
+Attente entre les touches. 1000 ms = 1 seconde.
+Clique, puis appuie sur la touche à répéter
+Vitesse de répétition pendant que tu maintiens le bouton
+Une commande ou un script lancé quand tu appuies sur le bouton
+Choisis le profil à modifier
+Clique, puis appuie sur le bouton qui servira de Hypershift
+Ce que font les boutons normalement
+Ce que font les boutons pendant que tu maintiens Hypershift
+Apparence claire ou sombre
+Un court message quand tu ouvres un programme qui a son profil
+Valeur de départ pour les nouvelles affectations
+La partie en arrière-plan qui fait marcher les boutons
+Clique pour choisir ce que fait ce bouton
+Coche les programmes concernés par ce profil
+Aide à améliorer Hypermouse
+Envoyer un avis
+Dis-nous ce qui manque ou n'a pas marché
+Faire un don
+Hypermouse est gratuit – un petit don le fait vivre
+Quitter
+Ouvrir
+Hypermouse {} est disponible
+Mettre à jour
+Télécharge et installe la nouvelle version. Tes profils sont conservés.
+Hypermouse {} est disponible – mets-le à jour avec ton gestionnaire de paquets
+Mise à jour de Hypermouse…
+Téléchargement…
+Installation… (saisis ton mot de passe)
+La mise à jour a échoué
+Fermer
+Rien n'a été modifié. Réessaie plus tard ou utilise l'installateur en une ligne.
+Version {}
+À jour
+Rechercher des mises à jour
+Vérification…
+Demande tout de suite à GitHub s’il existe un Hypermouse plus récent
+Certains boutons de ta souris sont bloqués (pavé latéral).
+Autoriser
+Permet à Hypermouse de lire le pavé latéral des souris MMO (t'ajoute au groupe input). Demande ton mot de passe.
+C'est fait – déconnecte-toi puis reconnecte-toi pour utiliser le pavé latéral.
+Hypermouse ne voit pas quel programme est au premier plan – GNOME a besoin de la petite extension xremap.
+Installer
+Installe l'extension GNOME xremap depuis extensions.gnome.org.
+C'est fait – déconnecte-toi puis reconnecte-toi pour que GNOME charge l'extension.
+Ça n'a pas marché. Réessaie plus tard.
+Bienvenue dans Hypermouse
+Appuie une fois sur chaque bouton de ta souris et fais défiler – chacun s'allume et obtient sa propre ligne.
+Clique sur l'action d'un bouton pour lui donner un nouveau rôle : une touche, un raccourci, une macro, turbo et plus.
+Des boutons différents par jeu ? Crée un profil et ajoute le jeu dans Programmes.
+Compris
+Masque ce guide. Tes boutons restent comme ils sont.
+{} boutons trouvés jusqu'ici
+Aucun bouton trouvé pour l'instant – appuie sur un !

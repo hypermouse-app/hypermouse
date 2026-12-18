@@ -1,0 +1,357 @@
+Standard
+Aktion
+Klick
+Deaktiviert
+Nächstes Profil
+Normale Taste
+Auswählen
+Aus Liste wählen
+Taste drücken…
+Häufige Aktion
+Taste oder Tastenkürzel
+Mausklick
+Nichts tun (Taste deaktivieren)
+Tippen / Halten (zwei Aktionen)
+Gedrückt halten (erneut drücken zum Loslassen)
+Makro (mehrere Tasten)
+Turbo (halten = wiederholen)
+Text eingeben
+Zum nächsten Profil wechseln
+Befehl / Skript ausführen
+Abbrechen
+Speichern
+Macht
+Buchstaben a–z, Ziffern, Leerzeichen, . , ! und neue Zeile.
+Einzugebender Text
+Kurz drücken macht das eine, Halten das andere.
+Tippen
+Halten
+Halten länger als (ms)
+Einmal drücken und die Taste bleibt gedrückt (ideal für Auto-Laufen). 
+Erneut drücken zum Loslassen.
+Hält gedrückt
+Wechselt zwischen den Profilen für das Programm, in dem du bist. 
+Erstelle mehrere Profile für dasselbe Programm, um es zu nutzen.
+Die Taste macht in den Programmen dieses Profils nichts.
+Klicke auf den Knopf und drücke dann die Taste oder Kombination.
+Sendet
+Tasten der Reihe nach
+Klicke auf Aufnehmen und drücke die Tasten nacheinander. 
+Esc oder Stopp beendet die Aufnahme.
+Aufnehmen
+Letzte Taste entfernen
+Leeren
+Meine Pausen aufnehmen
+Pausen genau so behalten, wie du die Tasten drückst
+Pause zwischen Tasten (ms)
+Solange du die Maustaste hältst, wird die Taste immer wieder 
+gedrückt – wie eine Turbotaste. Es stoppt, wenn du loslässt.
+Wiederholt
+Anschläge pro Sekunde
+Führt einen Befehl oder eine Skriptdatei aus, wenn du die Taste drückst 
+(mit bash, als du).
+Befehl
+Skriptdatei wählen
+Taste wählen
+Tasten drücken…
+Noch keine Tasten
+Stopp
+Skript wählen
+Nicht unterstützt: 
+Alle zurücksetzen
+Alle Tasten dieses Profils auf Standard zurücksetzen
+Dieses Profil exportieren…
+Alle Profile exportieren…
+Profile importieren…
+Profile speichern / laden
+Tasten
+Programme
+Einstellungen
+Profil
+Neues Profil
+Profil umbenennen
+Profil löschen
+Hypershift-Taste
+Halte sie, um jeder anderen Taste eine zweite Belegung zu geben
+Gilt für
+Programm hinzufügen
+Die Belegungen dieses Profils gelten nur in diesen Programmen. 
+Überall sonst funktionieren die Tasten wie gewohnt.
+Profil aktiv
+Ausschalten, um das Profil zu behalten, ohne es zu nutzen
+Alle Programme
+Dieses Profil überall nutzen (Programmprofile haben in ihren Programmen Vorrang)
+Hypershift
+Mausgeschwindigkeit (DPI)
+DPI in diesem Profil
+0 = nicht ändern. Geht zurück auf normal, wenn du das Programm verlässt.
+Mäuse
+Belegungen gelten nur für die hier eingeschalteten Mäuse. 
+Bewege eine Maus, damit sie erscheint.
+Ebene
+Normal
+Seitentasten 1–12 (MMO-Mäuse)
+Drücke eine Maustaste und ihre Zeile leuchtet auf. Klicke auf eine Belegung, um eine Taste, 
+ein Makro, Turbo oder ein Skript zu wählen. ↺ = Standard.
+Taste {}
+Mausrad und weitere Tasten
+Belegst du Scrollen hoch/runter, ersetzt das normales Scrollen in diesem Programm.
+Drücke eine Taste an deiner Maus (oder scrolle) und sie erscheint hier.
+Hochscrollen
+Runterscrollen
+Rad links kippen
+Rad rechts kippen
+Mittlere Taste
+Zurück-Taste
+Vorwärts-Taste
+Extra-Taste (vorwärts)
+Extra-Taste (zurück)
+Extra-Taste (Aufgabe)
+Aussehen
+System folgen
+Hell
+Dunkel
+Design
+Sprache
+Gilt beim nächsten Öffnen von Hypermouse
+Allgemein
+Hinweis, wenn ein Profil aktiv wird
+Im Infobereich anzeigen
+Symbol in der oberen Leiste mit schnellem Ein/Aus
+Beim Anmelden starten
+Mausbelegungen beim Anmelden automatisch einschalten
+Tastenkürzel für Not-Aus
+Schaltet alle Mausbelegungen aus und ein
+Lege in den Desktop-Einstellungen ein Tastenkürzel an, das ausführt: hypermouse --toggle
+Erweitert
+Erweiterte Funktionen
+Hypershift, Tippen/Halten, Makros, Turbo, Skripte, DPI und mehr
+Normale Mausgeschwindigkeit
+Normale DPI
+Gilt außerhalb von Profilen mit eigener DPI. 0 = merken, was die Maus hatte.
+Standards für neue Belegungen
+Turbo-Anschläge pro Sekunde
+Makropause zwischen Tasten (ms)
+Sicherungen
+Automatische Sicherungen
+Behält die letzten 10 Versionen deiner Profile. Wiederherstellen mit Importieren im ⋮-Menü.
+Sicherungsordner öffnen
+Dienst
+Läuft
+Gestoppt
+Gespeichert
+Konnte nicht speichern: {}
+Hypershift-Taste
+Profil aus
+Gilt für alle Programme
+Gilt für gewählte Programme
+Noch keine Programme
+Füge eins mit + hinzu – sonst wird das Profil nicht genutzt
+Programm entfernen
+Zurück auf Standard
+Ein Profil mit diesem Namen gibt es schon
+Profil erstellt – wähle seine Programme unter Programme
+Wie heißt das Spiel oder Programm?
+Erstellen
+Umbenannt
+Umbenennen
+Neuer Name für das Profil:
+Profil {} löschen?
+Seine Belegungen werden entfernt. Die Tasten funktionieren in diesen Programmen wie gewohnt.
+Löschen
+Profil gelöscht
+Programm entfernt
+Programm hinzugefügt
+Wähle aus dem, was gerade offen ist. Starte das Spiel zuerst, wenn es fehlt.
+Gib die Fensterklasse des Programms ein (dein Desktop lässt Hypermouse keine Fenster auflisten
+ – installiere kdotool unter KDE
+Keine offenen Fenster gefunden
+Fehlt etwas? Gib hier den Fensternamen ein
+Fenster auswählen…
+Hinzufügen
+Klicke jetzt auf das Fenster des Programms…
+Kein Fenster gewählt – wechsle innerhalb von 3 Sekunden zum Programm
+Hinzugefügt: {}
+Alle Belegungen in {} zurücksetzen?
+Alle Belegungen in {} zurücksetzen (Hypershift-Ebene)?
+Jede Taste funktioniert in den Programmen dieses Profils wieder wie gewohnt.
+Alles auf Standard
+Neue Taste: {}
+Aus
+Hypershift ({} halten)
+Solange du diese Taste hältst, nutzen die anderen Tasten ihre Hypershift-Belegungen. 
+Die Taste selbst macht in diesem Profil nichts anderes mehr.
+Verwenden
+Hypershift: {}
+aus
+Profile exportieren
+{} Profil(e) exportiert
+Konnte nicht exportieren: {}
+Profile importieren
+{} Profil(e) importiert
+Konnte nicht importieren: {}
+Drücke die neue Tastenkombination (mit Strg, Alt oder Super). Esc bricht ab.
+Not-Aus: {}
+Gerade nicht verbunden
+Maus gefunden: {}
+Mäuse aktualisiert
+Keine Maus gewählt – Belegungen sind aus
+Hypershift (halten
+xremap ist nicht installiert. Installiere das xremap-Paket für deinen Desktop (siehe README).
+Kein Zugriff auf deine Maus. Melde dich nach der Installation ab und wieder an (oder führe aus: sudo usermod -aG input $USER).
+Einige Tasten deiner Maus sind blockiert (Seiten-Tastenfeld). Führe aus: sudo usermod -aG input $USER 
+– melde dich dann ab und wieder an.
+Kein Zugriff auf /dev/uinput. Melde dich nach der Installation ab und wieder an (die udev-Regel von Hypermouse gibt Zugriff).
+Kopieren
+Einfügen
+Ausschneiden
+Rückgängig
+Wiederholen
+Alles auswählen
+Zurück (Browser, Dateien)
+Vorwärts (Browser, Dateien)
+Neuer Tab
+Tab schließen
+Geschlossenen Tab wieder öffnen
+Nächster Tab
+Vorheriger Tab
+Neu laden
+Vergrößern
+Verkleinern
+Wiedergabe / Pause
+Nächster Titel
+Vorheriger Titel
+Lauter
+Leiser
+Stumm
+Bildschirmfoto
+Fenster wechseln
+Übersicht / App-Menü
+Bildschirm sperren
+Enter
+Escape
+Entf
+Linksklick
+Doppelklick
+Rechtsklick
+Mittelklick
+Tippen: {} · Halten: {}
+Gedrückt halten: {}
+Makro: {}
+Turbo: {} ({}/s)
+Text: {}
+Skript: {}
+Kein Profil aktiv
+Mausbelegungen an
+Profil-Hinweise
+Hypermouse öffnen
+Mausbelegungen sind AUS
+Aktiv: {}
+Profil {} aktiv
+Deine Mausbelegungen für dieses Programm sind an.
+Hypermouse AUS
+Hypermouse AN
+Alle Mausbelegungen sind aus. Drücke das Tastenkürzel erneut, um sie einzuschalten.
+Deine Mausbelegungen sind wieder aktiv.
+Es gibt nur ein Profil für dieses Programm.
+Profil gewechselt.
+Weitere Tasten deiner Maus
+Tasten, die deine Maus als Tastatur-Tasten sendet (häufig bei günstigen Mäusen). Drücke eine, dann erscheint sie hier.
+Maustaste {}
+Beleuchtung (RGB)
+Eigene Farbe in diesem Profil
+Deine normale Beleuchtung kommt zurück, wenn du das Programm verlässt.
+Farbe pro Programm
+Jedes Profil kann deine Maus in eigener Farbe leuchten lassen. Lass es aus, wenn eine andere App (OpenRGB, Polychromatic…) die Beleuchtung steuert.
+Keine Maus mit einstellbarer Beleuchtung gefunden.
+Angeschlossen
+Nicht angeschlossen
+Lass es aus, wenn eine andere App (OpenRGB, Polychromatic…) die Beleuchtung steuert.
+Aus – meine eigene Beleuchtung behalten
+Eine Farbe für den ganzen Computer
+Beleuchtung
+Farbe
+Effekt
+Feste Farbe
+Atmen
+Regenbogen
+Welle
+Fertige Farben
+Statisch
+Eine Farbe, die dauerhaft leuchtet
+Die Farbe wird langsam heller und dunkler
+Wechselt durch alle Farben
+Farben fließen über das Gerät
+Wie sich das Licht verhält
+Wähle eine beliebige Farbe
+Klicke auf eine Farbe, um sie zu nutzen
+Hypermouse lässt deine Beleuchtung in Ruhe
+Ganzer Computer
+Überall das gleiche Licht
+Pro Programm
+Jedes Programm kann sein eigenes Licht haben
+Gib diesem Programm ein eigenes Licht
+Klicke und drücke dann eine Taste oder Maustaste
+Was diese Maustaste tun soll
+Wähle eine häufige Aktion, z. B. Kopieren, Lautstärke oder Screenshot
+Welchen Mausklick die Taste sendet
+Dieser Text wird getippt, wenn du die Taste drückst
+Was bei kurzem Drücken passiert
+Was passiert, wenn du die Taste hältst
+Wie lange du hältst, bevor es als Halten zählt. 1000 ms = 1 Sekunde.
+Diese Taste bleibt gedrückt, bis du die Taste erneut drückst
+Klicke und drücke dann die Taste oder das Kürzel
+Aufnahme starten und dann die Tasten der Reihe nach drücken
+Wartezeit zwischen den Tasten. 1000 ms = 1 Sekunde.
+Klicke und drücke dann die zu wiederholende Taste
+Wie schnell die Taste wiederholt wird, während du hältst
+Ein Befehl oder Skript, das beim Drücken ausgeführt wird
+Wähle das Profil, das du bearbeiten willst
+Klicke und drücke dann die Maustaste für Hypershift
+Was die Tasten normalerweise tun
+Was die Tasten tun, während du Hypershift hältst
+Helles oder dunkles Aussehen
+Eine kurze Nachricht, wenn du ein Programm mit eigenem Profil öffnest
+Startwert für neue Belegungen
+Der Hintergrunddienst, der deine Maustasten funktionieren lässt
+Klicke, um festzulegen, was diese Taste tut
+Hake die Programme an, für die dieses Profil gilt
+Hilf mit, Hypermouse besser zu machen
+Feedback senden
+Sag uns, was fehlt oder nicht funktioniert hat
+Spenden
+Hypermouse ist kostenlos – eine kleine Spende hält es am Laufen
+Beenden
+Öffnen
+Hypermouse {} ist verfügbar
+Aktualisieren
+Lädt die neue Version herunter und installiert sie. Deine Profile bleiben erhalten.
+Hypermouse {} ist verfügbar – aktualisiere es mit deiner Paketverwaltung
+Hypermouse wird aktualisiert…
+Wird heruntergeladen…
+Wird installiert… (Passwort eingeben)
+Aktualisierung fehlgeschlagen
+Schließen
+Es wurde nichts geändert. Versuch es später noch einmal oder nutze den Einzeiler-Installer.
+Version {}
+Aktuell
+Nach Updates suchen
+Wird geprüft…
+Fragt GitHub sofort, ob es ein neueres Hypermouse gibt
+Einige Tasten deiner Maus sind gesperrt (seitliches Tastenfeld).
+Erlauben
+Lässt Hypermouse das seitliche Tastenfeld von MMO-Mäusen lesen (fügt dich zur Gruppe input hinzu). Fragt nach deinem Passwort.
+Fertig – melde dich ab und wieder an, um das seitliche Tastenfeld zu nutzen.
+Hypermouse sieht nicht, welches Programm vorne ist – GNOME braucht die kleine xremap-Erweiterung.
+Installieren
+Installiert die xremap-Erweiterung für GNOME von extensions.gnome.org.
+Fertig – melde dich ab und wieder an, damit GNOME die Erweiterung lädt.
+Das hat nicht geklappt. Versuch es später noch einmal.
+Willkommen bei Hypermouse
+Drück jede Taste deiner Maus einmal und scrolle – jede leuchtet auf und bekommt eine eigene Zeile.
+Klick auf die Belegung einer Taste, um ihr eine neue Aufgabe zu geben: eine Taste, ein Kürzel, ein Makro, Turbo und mehr.
+Andere Tasten pro Spiel? Erstelle ein Profil und füge das Spiel unter Programme hinzu.
+Verstanden
+Blendet diese Anleitung aus. Deine Tasten bleiben, wie sie sind.
+Bisher {} Tasten gefunden
+Noch keine Tasten gefunden – drück eine!

@@ -1,0 +1,357 @@
+Padrão
+Ação
+Clique
+Desativado
+Próximo perfil
+Botão normal
+Escolher
+Escolher de uma lista
+Pressione uma tecla…
+Ação comum
+Tecla ou atalho
+Clique do mouse
+Não fazer nada (desativar botão)
+Toque / segurar (duas ações)
+Manter pressionada (pressione de novo para soltar)
+Macro (várias teclas)
+Turbo (segurar = repetir)
+Digitar texto
+Mudar para o próximo perfil
+Executar comando / script
+Cancelar
+Salvar
+Faz
+Letras a–z, números, espaço, . , ! e nova linha.
+Texto a digitar
+Um toque rápido faz uma coisa; segurar o botão faz outra.
+Toque
+Segurar
+Segurar por mais de (ms)
+Pressione uma vez e a tecla fica pressionada (ótimo para andar automático). 
+Pressione de novo para soltar.
+Mantém pressionada
+Alterna entre os perfis do programa em que você está. 
+Crie vários perfis para o mesmo programa para usar isso.
+O botão não faz nada nos programas deste perfil.
+Clique no botão e depois pressione a tecla ou combinação.
+Envia
+Teclas em ordem
+Clique em Gravar e pressione as teclas uma após a outra. 
+Esc ou Parar encerra a gravação.
+Gravar
+Remover última tecla
+Limpar
+Gravar minhas pausas
+Mantém as pausas exatamente como você pressiona as teclas
+Pausa entre teclas (ms)
+Enquanto você segura o botão do mouse, a tecla é pressionada de novo e 
+de novo – como um botão turbo. Para quando você solta.
+Repete
+Toques por segundo
+Executa um comando ou arquivo de script quando você pressiona o botão 
+(com bash, como você).
+Comando
+Escolher um arquivo de script
+Escolher tecla
+Pressione teclas…
+Nenhuma tecla ainda
+Parar
+Escolher um script
+Não suportado: 
+Redefinir tudo
+Voltar todos os botões deste perfil ao padrão
+Exportar este perfil…
+Exportar todos os perfis…
+Importar perfis…
+Salvar / carregar perfis
+Botões
+Programas
+Configurações
+Perfil
+Novo perfil
+Renomear perfil
+Excluir perfil
+Botão Hypershift
+Segure-o para dar a cada outro botão uma segunda função
+Vale para
+Adicionar programa
+As funções deste perfil só funcionam nestes programas. 
+Em todo o resto, os botões funcionam normalmente.
+Perfil ligado
+Desligue para manter o perfil sem usá-lo
+Todos os programas
+Usar este perfil em todo lugar (perfis de programa ainda têm prioridade nos seus programas)
+Hypershift
+Velocidade do mouse (DPI)
+DPI neste perfil
+0 = não mudar. Volta ao normal quando você sai do programa.
+Mouses
+As funções só valem para os mouses ligados aqui. 
+Mova um mouse para ele aparecer.
+Camada
+Normal
+Botões laterais 1–12 (mouses MMO)
+Pressione um botão do mouse e a linha dele acende. Clique numa função para escolher uma tecla, 
+um macro, turbo ou um script. ↺ = padrão.
+Botão {}
+Roda e outros botões
+Atribuir rolar para cima/baixo substitui a rolagem normal nesse programa.
+Pressione um botão do mouse (ou role) e ele aparece aqui.
+Rolar para cima
+Rolar para baixo
+Inclinar roda para a esquerda
+Inclinar roda para a direita
+Botão do meio
+Botão voltar
+Botão avançar
+Botão extra (avançar)
+Botão extra (voltar)
+Botão extra (tarefa)
+Aparência
+Seguir o sistema
+Claro
+Escuro
+Tema
+Idioma
+Vale na próxima vez que você abrir o Hypermouse
+Geral
+Aviso quando um perfil fica ativo
+Mostrar na bandeja
+Ícone na barra superior com liga/desliga rápido
+Iniciar ao entrar
+Ligar as funções do mouse automaticamente ao entrar
+Atalho de parada de emergência
+Desliga e liga todas as funções do mouse
+Adicione um atalho de teclado nas configurações da sua área de trabalho que execute: hypermouse --toggle
+Avançado
+Recursos avançados
+Hypershift, toque/segurar, macros, turbo, scripts, DPI e mais
+Velocidade normal do mouse
+DPI normal
+Usado fora de perfis com DPI próprio. 0 = lembrar o que o mouse tinha.
+Padrões para novas funções
+Toques turbo por segundo
+Pausa do macro entre teclas (ms)
+Backups
+Backups automáticos
+Guarda as 10 últimas versões dos seus perfis. Restaure com Importar no menu ⋮.
+Abrir pasta de backups
+Serviço
+Em execução
+Parado
+Salvo
+Não foi possível salvar: {}
+Tecla Hypershift
+Perfil desligado
+Vale para todos os programas
+Vale para os programas escolhidos
+Nenhum programa ainda
+Adicione um com + – senão o perfil não é usado
+Remover programa
+Voltar ao padrão
+Já existe um perfil com esse nome
+Perfil criado – escolha os programas dele em Programas
+Como se chama o jogo ou programa?
+Criar
+Renomeado
+Renomear
+Novo nome do perfil:
+Excluir o perfil {}?
+As funções dele são removidas. Os botões funcionam normalmente nesses programas.
+Excluir
+Perfil excluído
+Programa removido
+Programa adicionado
+Escolha entre o que está aberto agora. Abra o jogo primeiro se ele não aparecer.
+Digite a classe de janela do programa (sua área de trabalho não deixa o Hypermouse listar janelas
+ – instale o kdotool no KDE
+Nenhuma janela aberta encontrada
+Faltando? Digite aqui o nome da janela
+Escolher janela…
+Adicionar
+Clique agora na janela do programa…
+Nenhuma janela escolhida – mude para o programa em até 3 segundos
+Adicionado: {}
+Redefinir todas as funções de {}?
+Redefinir todas as funções de {} (camada Hypershift)?
+Todos os botões voltam a funcionar normalmente nos programas deste perfil.
+Tudo de volta ao padrão
+Novo botão: {}
+Desligado
+Hypershift (segure {})
+Enquanto você segura este botão, os outros usam as funções Hypershift. 
+O próprio botão não faz mais nada neste perfil.
+Usar
+Hypershift: {}
+desligado
+Exportar perfis
+{} perfil(is) exportado(s)
+Não foi possível exportar: {}
+Importar perfis
+{} perfil(is) importado(s)
+Não foi possível importar: {}
+Pressione a nova combinação (com Ctrl, Alt ou Super). Esc cancela.
+Parada de emergência: {}
+Não conectado agora
+Mouse encontrado: {}
+Mouses atualizados
+Nenhum mouse escolhido – funções desligadas
+Hypershift (segure
+O xremap não está instalado. Instale o pacote xremap para sua área de trabalho (veja o README).
+Sem acesso ao seu mouse. Saia e entre de novo após instalar (ou execute: sudo usermod -aG input $USER).
+Alguns botões do seu mouse estão bloqueados (teclado lateral). Execute: sudo usermod -aG input $USER 
+– depois saia e entre de novo.
+Sem acesso a /dev/uinput. Saia e entre de novo após instalar (a regra udev do Hypermouse dá acesso).
+Copiar
+Colar
+Recortar
+Desfazer
+Refazer
+Selecionar tudo
+Voltar (navegador, arquivos)
+Avançar (navegador, arquivos)
+Nova aba
+Fechar aba
+Reabrir aba fechada
+Próxima aba
+Aba anterior
+Recarregar
+Aumentar zoom
+Diminuir zoom
+Reproduzir / pausar
+Próxima faixa
+Faixa anterior
+Aumentar volume
+Diminuir volume
+Mudo
+Captura de tela
+Trocar de janela
+Visão geral / menu de apps
+Bloquear tela
+Enter
+Esc
+Delete
+Clique esquerdo
+Clique duplo
+Clique direito
+Clique do meio
+Toque: {} · Segurar: {}
+Manter pressionada: {}
+Macro: {}
+Turbo: {} ({}/s)
+Texto: {}
+Script: {}
+Nenhum perfil ativo
+Funções do mouse ligadas
+Avisos de perfil
+Abrir Hypermouse
+As funções do mouse estão DESLIGADAS
+Ativo: {}
+Perfil {} ativo
+Suas funções do mouse para este programa estão ligadas.
+Hypermouse DESLIGADO
+Hypermouse LIGADO
+Todas as funções do mouse estão desligadas. Pressione o atalho de novo para ligá-las.
+Suas funções do mouse estão ativas de novo.
+Só existe um perfil para este programa.
+Perfil trocado.
+Outros botões do mouse
+Botões que o mouse envia como teclas (comum em mouses baratos). Aperte um e ele aparece aqui.
+Tecla do mouse {}
+Iluminação (RGB)
+Cor própria neste perfil
+Sua iluminação normal volta quando você sai do programa.
+Cor por programa
+Cada perfil pode iluminar o mouse com sua própria cor. Deixe desligado se outro app (OpenRGB, Polychromatic…) controla a iluminação.
+Nenhum mouse com iluminação ajustável encontrado.
+Conectado
+Desconectado
+Deixe desligado se outro app (OpenRGB, Polychromatic…) controla a iluminação.
+Desligado – manter minha iluminação
+Uma cor para o computador todo
+Iluminação
+Cor
+Efeito
+Cor fixa
+Respiração
+Arco-íris
+Onda
+Cores prontas
+Fixo
+Uma cor que fica acesa
+A cor acende e apaga devagar
+Passa por todas as cores
+As cores fluem pelo dispositivo
+Como a luz se comporta
+Escolha a cor que quiser
+Clique em uma cor para usá-la
+O Hypermouse não mexe na sua iluminação
+Computador todo
+A mesma luz em todo lugar
+Por programa
+Cada programa pode ter sua própria luz
+Dê a este programa uma luz própria
+Clique e depois aperte uma tecla ou botão do mouse
+O que este botão do mouse deve fazer
+Escolha uma ação comum, como copiar, volume ou captura de tela
+Qual clique do mouse o botão envia
+Este texto é digitado quando você aperta o botão
+O que acontece num toque rápido
+O que acontece ao segurar o botão
+Quanto tempo segurar até contar como segurar. 1000 ms = 1 segundo.
+A tecla fica pressionada até você apertar o botão de novo
+Clique e depois aperte a tecla ou atalho a enviar
+Comece a gravar e aperte as teclas em ordem
+Espera entre as teclas. 1000 ms = 1 segundo.
+Clique e depois aperte a tecla a repetir
+Velocidade de repetição enquanto você segura o botão
+Um comando ou script que roda ao apertar o botão
+Escolha qual perfil editar
+Clique e aperte o botão que será o Hypershift
+O que os botões fazem normalmente
+O que os botões fazem enquanto você segura o Hypershift
+Visual claro ou escuro
+Uma mensagem curta ao abrir um programa com perfil próprio
+Valor inicial para novas atribuições
+A parte em segundo plano que faz os botões funcionarem
+Clique para escolher o que este botão faz
+Marque os programas deste perfil
+Ajude a melhorar o Hypermouse
+Enviar feedback
+Conte o que falta ou o que não funcionou
+Doar
+O Hypermouse é grátis – uma pequena doação o mantém vivo
+Sair
+Abrir
+Hypermouse {} está disponível
+Atualizar
+Baixa e instala a nova versão. Seus perfis são mantidos.
+Hypermouse {} está disponível – atualize pelo seu gerenciador de pacotes
+Atualizando o Hypermouse…
+Baixando…
+Instalando… (digite sua senha)
+A atualização falhou
+Fechar
+Nada foi alterado. Tente mais tarde ou use o instalador de uma linha.
+Versão {}
+Atualizado
+Procurar atualizações
+Verificando…
+Pergunta agora ao GitHub se há um Hypermouse mais novo
+Alguns botões do seu mouse estão bloqueados (teclado lateral).
+Permitir
+Permite que o Hypermouse leia o teclado lateral de mouses MMO (adiciona você ao grupo input). Pede sua senha.
+Pronto – saia e entre de novo para usar o teclado lateral.
+O Hypermouse não vê qual programa está na frente – o GNOME precisa da pequena extensão xremap.
+Instalar
+Instala a extensão xremap do GNOME a partir de extensions.gnome.org.
+Pronto – saia e entre de novo para o GNOME carregar a extensão.
+Não deu certo. Tente mais tarde.
+Bem-vindo ao Hypermouse
+Pressione cada botão do mouse uma vez e role – cada um acende e ganha sua própria linha.
+Clique na função de um botão para dar a ele um novo trabalho: uma tecla, um atalho, uma macro, turbo e mais.
+Quer botões diferentes em cada jogo? Crie um perfil e adicione o jogo em Programas.
+Entendi
+Oculta este guia. Seus botões ficam como estão.
+{} botões encontrados até agora
+Nenhum botão encontrado ainda – pressione um!
